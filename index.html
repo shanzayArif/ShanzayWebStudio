@@ -1,0 +1,89 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Shanzay Web Studio</title>
+
+  <!-- Montserrat font -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+ 
+  <!-- decorative animated background -->
+  <div class="bg-wrap" aria-hidden="true">
+    <div class="shape s1"></div>
+    <div class="shape s2"></div>
+    <div class="shape s3"></div>
+    <div class="shape s4"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <div class="logo-badge">SW</div>
+      <div class="brand-text">Shanzay <span>Web Studio</span></div>
+    </div>
+    <nav class="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-inner">
+        <h1>Hi — I’m <span>Shanzay</span></h1>
+        <p class="lead">I build modern, elegant websites that feel friendly and look professional. Let’s make something beautiful together.</p>
+        <div class="hero-cta">
+          <button class="btn primary" onclick="scrollToContact()">Work with me</button>
+          <a class="btn ghost" href="#services">See services</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="card-section about">
+      <h2>About Me</h2>
+      <p>
+        I’m a web designer & frontend maker who loves clean layouts, cozy micro-animations,
+        and websites that tell a story. I focus on responsive design so your site looks great
+        on phones, tablets, and desktops.
+      </p>
+    </section>
+
+    <section id="services" class="card-section services">
+      <h2>Services</h2>
+      <div class="grid">
+        <article class="service-card">
+          <h3>Web Design</h3>
+          <p>Modern, professional pages tailored to your brand — responsive and user-friendly.</p>
+        </article>
+        <article class="service-card">
+          <h3>Frontend Development</h3>
+          <p>Well-structured HTML, clean CSS, and small interactive bits using JavaScript.</p>
+        </article>
+        <article class="service-card">
+          <h3>Brand Sprucing</h3>
+          <p>Need color or font advice? I help choose a look that matches your vibe.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="card-section contact">
+      <h2>Contact</h2>
+      <p>If you like what you see, send a quick message — I reply fast!</p>
+      <a class="btn primary" href="mailto:shanzaywebstudio@gmail.com">Email me</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© 2025 Shanzay Web Studio — Crafted with care ✨</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
